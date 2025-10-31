@@ -1,0 +1,43 @@
+/* This is a CSS comment. It explains the code. */
+
+/* This styles the entire page */
+body {
+    font-family: Arial, sans-serif;  /* Sets a clean font */
+    margin: 40px;                   /* Adds some space from the edge */
+    background-color: #8a6b6b;      /* A light gray background color */
+}
+
+/* This styles your name (the h1 tag) */
+h1 {
+    color: #333;                     /* A dark gray color for the text */
+    border-bottom: 2px solid #262525;   /* Puts a solid line under your name */
+    padding-bottom: 10px;            /* Adds space between your name and the line */
+}
+
+/* This styles your summary (the p tag) */
+p {
+    color: #473838;                     /* A medium gray color for the text */
+    line-height: 1.6;               /* Adds space between the lines of text */
+}
+/* This styles your new section titles (h2) */
+h2 {
+    color: #c00a0a;
+    margin-top: 30px; /* Adds space above the title */
+}
+
+/* This styles your project title (h3) */
+h3 {
+    color: #080000;
+    margin-top: 0px;
+}
+
+/* This styles your bullet-point list */
+ul {
+    padding-left: 20px; /* Moves the bullets in a little */
+}
+
+/* This styles each bullet point */
+li {
+    color: #555;
+    margin-bottom: 8px; /* Adds a little space between each skill */
+}
